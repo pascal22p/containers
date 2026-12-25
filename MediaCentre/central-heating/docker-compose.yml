@@ -92,7 +92,7 @@ services:
         max-file: "3"
 
   adminer-ch:
-    image: adminer:latest
+    image: adminer:6.3.4
     container_name: adminer-ch
     restart: unless-stopped
     environment:
